@@ -1,3 +1,4 @@
 time_ist,asset,timeframe,event,details
 23 Dec 23:30 IST,BTCUSD,1h,CANCEL,CANCELLED BTCUSD 1h [Trendline breakout]: not filled in time. | Remove the buy limit.
 24 Dec 02:30 IST,XAGUSD,4h,ORDER,"BUY LIMIT XAGUSD 4h [FVG pullback] | Why: bullish fair value gap 41.27-41.62, price above the 50 EMA. | Entry 41.62 | SL 41.24 | Target 1:1 42.00 | Target 1:2 42.39 | Target 1:3 42.77 | Valid for 20 candles (until 27 Dec 10:30 IST). | Risk 1-2% of your account, not 20%. |  | Spot XAGUSD equivalent (futures +0.11 vs spot): | Entry 41.51 | SL 41.12 | Target 1:1 41.89 | Target 1:2 42.28 | Target 1:3 42.66"
+24 Dec 11:15 IST,NIFTY,1h,EXIT,"EXIT NIFTY 1h [Trendline breakout] LONG | Closed at 25,335.48 by stop loss. | 1:1 plan: +1.00R | 1:2 plan: -1.00R | 1:3 plan: -1.00R | (before costs)"
